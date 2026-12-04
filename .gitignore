@@ -6,6 +6,7 @@
 *.wdb
 *.vcd
 *.dcp
+*.xpr
 
 **/.Xil/
 **/*.cache/
